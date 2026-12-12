@@ -2,3 +2,5 @@ results-*.tsv
 .DS_Store
 Thumbs.db
 my-ads/
+mcp/.env
+.env
