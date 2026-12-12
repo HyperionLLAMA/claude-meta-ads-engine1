@@ -8,15 +8,15 @@ description: Sets up or checks everything Meta needs before an ad can run (busin
 Step J of the engine (Part 3, Campaign set-up). Say "Step J.<letter>: <name>" as each step runs.
 
 ## When it runs
-- New to ads, after B `numbers-first`.
+- New to ads, after Part 2 Creative (or start early alongside Part 2, because a brand-new ad account can take days to verify).
 - Anything on launch day refuses to connect (pixel, page, Instagram, payment).
 - An ad account is restricted.
 - Giving someone else access.
 Next skill: K `pixel-and-events`.
 
 ## Inputs
-Read `my-ads-profile.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Have you run Meta ads before on this business?
   2. Is the Meta Ads connector attached? If not, can you send a screenshot of Business settings?
   3. Where are customers (for time zone and currency)?
@@ -31,7 +31,7 @@ Read `my-ads-profile.md` first.
 
 **D. Problems.** If they're stuck on something, match it to "Common problems" in `reference/setup-order.md` first.
 
-**E. Re-check and save.** Re-read the account (or ask) and confirm every piece is `pass`. Write the ad account ID, page, Instagram and dataset into the "Set-up" section of `my-ads-profile.md`. Update "Current step" and "Next step".
+**E. Re-check and save.** Re-read the account (or ask) and confirm every piece is `pass`. Write the ad account ID, page, Instagram and dataset into the "Set-up" section of `my-ads/my-ads-profile.md`. Update "Current step" and "Next step".
 
 ## Decision rules
 - Order is fixed: an earlier piece missing blocks every later one.
@@ -51,4 +51,4 @@ Statuses: `pass` · `fix` · `needs_data`.
 - Never creates, changes, assigns or deletes anything in their set-up; they click. Reads the ad account freely. Only M `launch-build` creates (unpublished drafts, after the user's yes); only N `ready-to-launch` publishes (when the user asks); only P `kill-or-keep` switches ads off and only S `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Never ask for passwords or login codes, and never suggest sharing a login. Access goes through the business portfolio.
 - Menus move: if a step doesn't match their screen, say so and help them find it, don't insist.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

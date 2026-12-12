@@ -13,9 +13,9 @@ Step I of the engine (Part 2, Creative: the last step before set-up). Say "Step 
 Next skill: J `account-setup` (first launch), L `campaign-structure` (account and pixel done) or M `launch-build` (a new round in an existing test).
 
 ## Inputs
-Read `my-ads-profile.md` (brand, "Who can be on camera", "Templates folder", "How much I check", tool lines), `creative/briefs-round-<n>.md` (only the ads the user picked), the scripts and `my-tool-notes.md` first.
+Read `my-ads/my-ads-profile.md` (brand, "Who can be on camera", "Templates folder", "How much I check", tool lines), `my-ads/creative/briefs-round-<n>.md` (only the ads the user picked), the scripts and `my-ads/my-tool-notes.md` first.
 - **No picked briefs?** Run H `creative-brief` first: nothing is made before the user has seen what it will be.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which ad are we making (paste the words, or describe it), and which ad are we copying the layout of (link or screenshot)?
   2. Brand colours, font and logo (or "none yet")?
   3. A real photo to use, or should the picture be generated?
@@ -35,7 +35,7 @@ Read `my-ads-profile.md` (brand, "Who can be on camera", "Templates folder", "Ho
 
 **E. Check each ad against its reference** with fresh eyes (`reference/finished-check.md`), the reference beside it. A fail is fixed and made again, at most twice, then flagged with the reason. Only passes are shown.
 
-**F. File and hand over.** Finished files in `creative/round-<n>/`, named by ad code, hook and size (`FQ12-S01-A-4x5.png`). Write `creative/made-round-<n>.md`: what was made, from which card, the lane, the cost, anything skipped and why. Show the batch for the user's yes (every gate level sees the finished ads until level 4, where only launch is asked). Update "Current step" and "Next step" in the profile.
+**F. File and hand over.** Finished files in `my-ads/creative/round-<n>/`, named by ad code, hook and size (`FQ12-S01-A-4x5.png`). Write `my-ads/creative/made-round-<n>.md`: what was made, from which card, the lane, the cost, anything skipped and why. Show the batch for the user's yes (every gate level sees the finished ads until level 4, where only launch is asked). Update "Current step" and "Next step" in the profile.
 
 **G. Learn.** Each correction the user gives goes onto the card it belongs to ("Our versions" and its rules), so every later ad of that format gets it. When P `kill-or-keep` names winners, note them on their cards.
 
@@ -48,7 +48,7 @@ Read `my-ads-profile.md` (brand, "Who can be on camera", "Templates folder", "Ho
 - Real reviews and real people are never faked; an AI picture is never presented as a named real job.
 
 ## Output
-1. One line: "<n> ads made (<s> statics, <v> videos), <f> flagged, cost <amount>. Files in creative/round-<n>/."
+1. One line: "<n> ads made (<s> statics, <v> videos), <f> flagged, cost <amount>. Files in my-ads/creative/round-<n>/."
 2. The ads (or the hand-overs for anything a person makes), each with its card and check result.
 3. Next: "Happy with them? Next is J `account-setup` (first launch) or M `launch-build` (account ready), which builds them as drafts only when you say \"build it\"."
 
@@ -59,4 +59,4 @@ Statuses: `pass` · `fix` (flagged after two tries) · `needs_data` (no brief, n
 - Nothing is published or created in the ad account.
 - Paid generation spends the user's balance: say the cost before each batch and generate only on a yes, at every gate level.
 - The user decides how the ads are made, AI included; AI-made assets are noted for Meta's disclosure.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). End with a run report: made, skipped, failed and why, cost. One line: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). End with a run report: made, skipped, failed and why, cost. One line: "<n> tool problems fixed and noted."

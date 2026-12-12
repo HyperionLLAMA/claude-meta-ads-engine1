@@ -1,6 +1,6 @@
 # My ads profile
 
-Written by `get-started`. Every skill reads this first so you never answer the same question twice. Change anything at any time; just tell Claude "update my ads profile".
+Written by `get-started` and saved as `my-ads/my-ads-profile.md`. Every skill reads this first so you never answer the same question twice. Change anything at any time; just tell Claude "update my ads profile".
 
 Last updated: <date>
 

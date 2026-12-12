@@ -13,13 +13,13 @@ Step M of the engine (Part 3, Campaign set-up). Say "Step M.<letter>: <name>" as
 Next skill: N `ready-to-launch`.
 
 ## Inputs
-Read `my-ads-profile.md` and the latest `campaigns/test-plan-<yyyy-mm>.md` first.
+Read `my-ads/my-ads-profile.md` and the latest `my-ads/campaigns/test-plan-<yyyy-mm>.md` first.
 - **No test plan?** Run L `campaign-structure` first (quickly, if they're in a hurry); the build comes from it.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. The page and Instagram account the ads run under
   2. The dataset ID and the event
   3. The link each ad sends people to
-- Also needed: the ad files in both sizes (from I `produce-ads`, in `creative/round-<n>/`), the words for each ad (or "write them" → F `hooks-and-scripts`), the button for each ad.
+- Also needed: the ad files in both sizes (from I `produce-ads`, in `my-ads/creative/round-<n>/`), the words for each ad (or "write them" → F `hooks-and-scripts`), the button for each ad.
 - The Meta Ads connector. Not connected? Ask them to connect it (Settings → Connectors → Meta Ads). If they can't, the build is by hand from the sheet (step G).
 
 ## Steps
@@ -35,7 +35,7 @@ Read `my-ads-profile.md` and the latest `campaigns/test-plan-<yyyy-mm>.md` first
 
 **E. Build.** Follow `reference/connector-build.md` in order: account facts, media, campaign, ad sets, creatives, ads, fixing any errors the connector reports as you go. Ask about AI-made media before the creatives. Never publish or activate.
 
-**F. Read it back.** Read the draft and list what's there against the sheet. Say whether it went into the Ads Manager draft or was created paused. Save `campaigns/build-sheet-<campaign>.md` with the IDs, status "built as draft <date>", and any automatic enhancements Meta switched on. Update "Current step" and "Next step" in the profile.
+**F. Read it back.** Read the draft and list what's there against the sheet. Say whether it went into the Ads Manager draft or was created paused. Save `my-ads/campaigns/build-sheet-<campaign>.md` with the IDs, status "built as draft <date>", and any automatic enhancements Meta switched on. Update "Current step" and "Next step" in the profile.
 
 **G. Without the connector.** Give the "Click by click" path from `reference/build-sheet.md` with their names and values in it. They build it, save it unpublished, and tell you when it's done.
 
@@ -61,4 +61,4 @@ Statuses: `pass` (built as draft, or sheet ready to build by hand) · `fix` (blo
 - Builds only as an unpublished draft (or paused), only after the user's yes. Never publishes or activates (that's N `ready-to-launch`, on the user's word), and never pauses, deletes or changes the budget of anything already in the account.
 - The AI disclosure is the user's call: ask, never assume.
 - Menus move. Without the connector, if their screen doesn't match, find the setting by what it does.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

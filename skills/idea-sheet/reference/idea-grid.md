@@ -85,11 +85,11 @@ Offer in this round (HOME O): <the locked offer, word for word> · believability
 What we're testing: <angles | formats | one angle in several formats> · split: <s> statics, <v> videos
 Proven formats in this market: <advertiser · days · link · layout, one line each>
 
-| # | Static or video | Format card (or ad to recreate, link) | Template, recreate or wildcard | Angle (kind + one line) | Hook type (H1–H11) + hook idea | Recipe (R1–R10) | Proof it uses | Source of the idea |
+| # / Ad code | Static or video | Format card (or ad to recreate, link) | Template, recreate or wildcard | Angle (kind + one line) | Hook type (H1–H11) + hook idea | Recipe (R1–R10) | Proof it uses | Source of the idea |
 |---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | |
+| 1 / `FQ12-S01` | | | | | | | | |
 ...
-Spares (next round): <ideas that didn't make the 5>
+Spares (next round): <ideas that didn't make this round>
 ```
 
 ## One thing at a time

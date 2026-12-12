@@ -1,7 +1,7 @@
 # Scaling: spending more without breaking what works
 
 ## Ready? (all four)
-1. **Winners:** enough ads at or under target to fill a scaling campaign (rules of thumb, section 4: usually 3–6, 2 on a small budget).
+1. **Winners:** enough ads at or under target to fill a scaling campaign (rules of thumb, section 4: usually 4–5, 2 on a small budget).
 2. **Steady:** at target for 3 days in a row, not one lucky day.
 3. **Real:** the results are real, checked in the tracking sheet against the business's own records (calls, sales), not only Meta's count.
 4. **Ready for more:** new ads already in the pipeline (the test keeps finding the next winners), and the business can handle more leads or orders.

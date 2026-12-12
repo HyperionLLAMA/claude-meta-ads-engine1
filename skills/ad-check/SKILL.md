@@ -14,9 +14,9 @@ Step G of the engine (Part 2, Creative). Say "Step G.<letter>: <name>" as each s
 Next skill: H `creative-brief` (new ads), or back to the skill that sent them here.
 
 ## Inputs
-Read `my-ads-profile.md` first.
+Read `my-ads/my-ads-profile.md` first.
 - The ad: a script, the primary text and headline, the image or video (or a description of it), and the link. With the connector, an ad ID or name is enough.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Who's the ad for, and what should they do after seeing it?
   2. What's the link it sends people to?
   3. Is every review, number and offer in it real and current?
@@ -32,7 +32,7 @@ Read `my-ads-profile.md` first.
 
 **E. Rewrite the weakest part.** The lowest-scoring check (or the first allowed fix), rewritten in their voice. Show before and after. Don't rewrite what already scores 2.
 
-**F. Save** the scores and rewrites into the script file (or `scripts/ad-check-<date>.md`). Update "Current step" and "Next step" in the profile. At gate level 2 and above (`reference/creative-gates.md`) a rewrite that lifts the score is applied without asking; at level 1 the user picks.
+**F. Save** the scores and rewrites into the script file (or `my-ads/scripts/ad-check-<date>.md`). Update "Current step" and "Next step" in the profile. At gate level 2 and above (`reference/creative-gates.md`) a rewrite that lifts the score is applied without asking; at level 1 the user picks.
 
 ## Decision rules
 - Allowed comes before score: a 14/14 ad that breaks Meta's rules won't run. Heads-ups are the user's call.
@@ -51,4 +51,4 @@ Statuses: `pass` (ready) · `fix` · `needs_data` (can't see the image, video or
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Never help get round Meta's rules; fix the ad so it follows them.
 - Reads the ad account freely; edits nothing.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

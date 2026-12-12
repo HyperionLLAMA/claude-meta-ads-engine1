@@ -10,7 +10,7 @@ Reference: <link or picture of the card's reference ad, side by side with our pl
 Words, slot by slot:
   <slot>: "<words>"
   <slot>: "<words>"
-Picture: <real photo: photos/<job>/<file> | AI: <the scene in a line>>
+Picture: <real photo: my-ads/photos/<job>/<file> | AI: <the scene in a line>>
 Video beats (video only): <time> · <what's said> · <what's on screen>
 Rough cut: <link, or "none (no video tools here)">
 Made by: <Claude (which tool) | owner on phone | editor | designer>
@@ -57,7 +57,7 @@ Brand: <colours, font, logo placement>
 Carousel cards: 1 <hook> · 2 <…> · … · last <next step>
 Keep clear: top ~15% and bottom ~35% of the 9:16 version (buttons and captions cover it)
 Must not: <…>
-Files back: <ad code>-4x5.jpg, <ad code>-9x16.jpg
+Files back: <ad code>-A-4x5.png, <ad code>-A-9x16.png (or .jpg; omit -A when there is only one hook)
 ```
 
 ## Filming on a phone (for owners doing it themselves)

@@ -13,8 +13,8 @@ Step R of the engine (Part 4, Analyse). Say "Step R.<letter>: <name>" as each st
 Next skill: F `hooks-and-scripts` (new words) → H `creative-brief` → I `produce-ads` → M `launch-build` (into the test campaign).
 
 ## Inputs
-Read `my-ads-profile.md`, `ads-tracker.md` and the latest idea sheet first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md`, `my-ads/reports/ads-tracker.md` and the latest idea sheet first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which ads are winning, and which have you switched off?
   2. What can you make this week (film, design, AI)?
   3. What's the daily test budget?
@@ -31,7 +31,7 @@ Read `my-ads-profile.md`, `ads-tracker.md` and the latest idea sheet first.
 
 **E. Hand over.** A short list of what to make: for each, the parent ad, the one change, and what's reused. Words to write → F `hooks-and-scripts`; making it → H `creative-brief` then I `produce-ads`; putting it live → M `launch-build`.
 
-**F. Save** the plan to `ads-tracker.md` (new rows, status `planned`) and update "Current step" and "Next step" in the profile.
+**F. Save** the plan to `my-ads/reports/ads-tracker.md` (new rows, status `planned`) and update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - One change per version.
@@ -50,4 +50,4 @@ Statuses: `pass` · `needs_data` (no winners or losers yet: wait for P `kill-or-
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Plans only; M `launch-build` builds, as drafts, after the user's yes.
 - Reads the ad account freely; changes nothing.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

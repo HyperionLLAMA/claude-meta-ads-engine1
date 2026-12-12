@@ -13,9 +13,9 @@ Step H of the engine (Part 2, Creative). Say "Step H.<letter>: <name>" as each s
 Next skill: I `produce-ads`.
 
 ## Inputs
-Read `my-ads-profile.md` (especially "Who makes the ads", "Who can be on camera", "Templates folder" and "How much I check"), the latest `idea-sheet-round-*.md` and `scripts-round-*.md` first.
+Read `my-ads/my-ads-profile.md` (especially "Who makes the ads", "Who can be on camera", "Templates folder" and "How much I check"), the latest `my-ads/scripts/idea-sheet-round-*.md` and `my-ads/scripts/scripts-round-*.md` first.
 - **No scripts?** Run F `hooks-and-scripts` first; a brief without words is a guess.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Who's making the ads: Claude (with your tools), you on a phone, an editor, a designer?
   2. Brand colours, font and logo (or "none yet")?
   3. What can be filmed or photographed for real (the work, the product, the place, people)?
@@ -31,7 +31,7 @@ Read `my-ads-profile.md` (especially "Who makes the ads", "Who can be on camera"
 
 **E. Hand-over for people.** For anything a person makes (the owner filming, an editor, a designer), add the full brief from `reference/brief-template.md` (video brief, image brief, filming on a phone, editing) and batch it into one session: all hooks back to back, then the bodies, then the extra shots.
 
-**F. Save and stop.** `creative/briefs-round-<n>.md`. Update "Current step" and "Next step" in the profile. Show the pages and **stop for the user's pick**: at gate level 1 one ad at a time, at 2 as one batch; at 3 and 4 carry on, except for a wildcard or a recreated format, which always waits (`reference/creative-gates.md`).
+**F. Save and stop.** `my-ads/creative/briefs-round-<n>.md`. Update "Current step" and "Next step" in the profile. Show the pages and **stop for the user's pick**: at gate level 1 one ad at a time, at 2 as one batch; at 3 and 4 carry on, except for a wildcard or a recreated format, which always waits (`reference/creative-gates.md`).
 
 ## Decision rules
 - Every ad copies a format card or a proven competitor ad; nothing is freestyled. No reference on the page means it goes back to E `idea-sheet`.

@@ -1,13 +1,13 @@
 {
   "name": "meta-ads-engine",
   "description": "Free Claude skills that run Meta ads for local businesses (built on home improvement): numbers, research, offer, ad plan, HOME scripts, ads made from proven formats, testing and scaling.",
-  "version": "0.14.0",
+  "version": "0.14.1",
   "author": {
     "name": "Chris Vandy"
   },
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "repository": "https://github.com/chrisavandy-automation/claude-meta-ads-engine",
+  "repository": "https://github.com/HyperionLLAMA/claude-meta-ads-engine1",
   "keywords": [
     "meta ads",
     "facebook ads",

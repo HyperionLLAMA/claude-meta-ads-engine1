@@ -39,7 +39,7 @@ C1–C3 are your own (they prove people pay). C4–C6 are outside (they show the
 ## C4 Competitors (step C.E)
 **Who:** 3–5 direct competitors, 2–3 bigger brands selling to the same people, 1–2 businesses in another trade that sell the same way (e.g. another local service that books a free visit). Confirm the list in one line.
 
-**Meta Ad Library** (facebook.com/ads/library): country, "All ads", search by name and by keyword. Keep the long runners (rules of thumb, section 5). Record for each ad worth studying:
+**Meta Ad Library** (facebook.com/ads/library): country, "All ads", search by name and by keyword. Most ad-account connectors don't expose the public Ad Library, so if the connector can't search it, have the user browse `facebook.com/ads/library` and paste links or screenshots. Keep the long runners (rules of thumb, section 5). Record for each ad worth studying:
 
 | Field | Why |
 |---|---|

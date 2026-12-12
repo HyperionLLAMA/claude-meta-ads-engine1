@@ -30,7 +30,7 @@ Small-budget start, the catch: one ad can take most of the money in a day. An ad
 
 ## Settings for a test (unless there's a reason to change one)
 - **Audience:** broad. Locations + age only; let Meta's automatic audience find people. Interests only when the product is so specific that broad wastes money (and test it against broad).
-- **Locations:** where you can actually sell. National or online: the country (or countries). Local business: the towns, postcodes or a radius you serve, and nothing outside it. Choose "people living in" if the option is there, so tourists don't count.
+- **Locations:** where you can actually sell. National or online: the country (or countries). Local business: the towns, postcodes or a radius you serve, and nothing outside it. Choose "people living in" if the option is there, so tourists don't count (Meta removed this toggle on most accounts and defaults to "living in or recently in"; if the option isn't shown, move on).
 - **Placements:** automatic (Meta picks Facebook, Instagram, Reels, Stories and so on). Remove one only if it's clearly wasting money once data comes in.
 - **Bid:** highest volume, no cost cap, until you know your real costs.
 - **Dynamic / mixed creative:** off while testing, so each ad is one known thing.
@@ -38,7 +38,9 @@ Small-budget start, the catch: one ad can take most of the money in a day. An ad
 - **Exclusions:** existing customers if you have a list; nothing else at first.
 
 ## Special ad categories
-Required by Meta for: housing (property sale or rent, mortgages, letting, home insurance), employment (job ads), credit and financial products, and social, electoral or political issues. These narrow the targeting options (no age or postcode targeting in some places). Building work, home improvement, healthcare and most services are **not** in a category. If unsure, check Meta's current list; picking one you don't need limits targeting for nothing, leaving one out that you need gets ads rejected.
+Required by Meta for: housing (property sale or rent, mortgages, letting, home insurance), employment (job ads), financial products and services (credit, loans, banking, insurance, investment), and social, electoral or political issues. These narrow the targeting options (no age or postcode targeting in some places). Building work, home improvement, healthcare and most services are **not** in a category. If unsure, check Meta's current list; picking one you don't need limits targeting for nothing, leaving one out that you need gets ads rejected.
+
+**Health & Wellness data restrictions:** Meta restricts lower-funnel website pixel events (`Lead`, `Schedule`, `Purchase`) on domains categorised under health and wellness (such as clinics, physiotherapists, or therapists). If your domain is restricted, use Meta's Instant Forms or allowed upper-funnel events instead.
 
 ## Naming
 Names are for you, not the customer. Every ad's code comes from the campaign it's in, so one glance at a code tells you which campaign, which type of ad and which version, and the same code is used in the tracking sheet.

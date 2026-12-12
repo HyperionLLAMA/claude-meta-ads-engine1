@@ -14,8 +14,8 @@ Step S of the engine (Part 5, Scale). Say "Step S.<letter>: <name>" as each step
 Next skill: M `launch-build` (to build the scaling campaign), then back here each review.
 
 ## Inputs
-Read `my-ads-profile.md` and `ads-tracker.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` and `my-ads/reports/ads-tracker.md` first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What's your target cost per result?
   2. Which ads are winning, and for how long?
   3. How many more leads or orders a week could the business handle?
@@ -36,7 +36,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 
 **F. Feed and capacity.** Which new test winners go in, which tired ads come out (with P `kill-or-keep`), and whether leads are outrunning what the business can handle.
 
-**G. Save** the stage, the budget schedule and any change to `ads-tracker.md` ("What changed today") and the profile.
+**G. Save** the stage, the budget schedule and any change to `my-ads/reports/ads-tracker.md` ("What changed today") and the profile.
 
 ## Decision rules
 - No scaling on one good day, on Meta's numbers alone, or with nothing new in the pipeline.
@@ -56,4 +56,4 @@ Statuses: `pass` · `fix` (not ready yet) · `needs_data` (no target, or no real
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Creates only through M `launch-build` (drafts, after the user's yes). Changes a budget only here, only on the scaling campaign, only on the user's word or standing permission. Never deletes.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

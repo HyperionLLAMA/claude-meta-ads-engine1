@@ -1,5 +1,7 @@
 # Plan (v2, 30 Nov 2026)
 
+> **Historical snapshot:** The 22-skill table and ARMS table below record the initial 30 Nov plan. For the live 23-skill map (A–W) and current account rules (standing permissions, `ready-to-launch` publishing, etc.), see `skills/get-started/reference/engine-map.md` and `CLAUDE.md`.
+
 **What:** a free pack of Claude skills that walks anyone, in any industry, through running Meta ads end to end with Claude. Given away free (comment-to-get-it on LinkedIn, so it doubles as a lead magnet), public on launch day.
 **Method source:** Chris's private notes (brain repo). Rebuilt here in Chris's own words, names and examples. No source names or text.
 **Structure model:** one job per skill, grouped, each with the same six parts (`docs/skill-template.md`); numbers labelled as starting points; `needs_data` instead of guessing.

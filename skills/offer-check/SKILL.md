@@ -14,9 +14,9 @@ Step D of the engine (Part 1, Foundations). Say "Step D.<letter>: <name>" as eac
 Next skill: E `idea-sheet` (new to ads), or back to the skill that sent them here. A brand-new ad account can take days to verify: if there isn't one yet, start J `account-setup` now too.
 
 ## Inputs
-Read `my-ads-profile.md` and the latest `market-research-*.md`, its brief and "For the offer" section first (the #1 fear, the objections, competitors' first steps, the wedge).
+Read `my-ads/my-ads-profile.md` and the latest `my-ads/research/market-research-*.md`, its brief and "For the offer" section first (the #1 fear, the objections, competitors' first steps, the wedge).
 - **No research file?** Run C `market-research` first, then come back. If the user wants an offer now anyway, build it from the quick questions below and mark it `hypothesis` until the research is done.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, and roughly what's a typical job worth?
   2. What do you offer people now before they buy (quote, visit, survey, nothing)?
   3. What do customers worry about most before choosing someone?
@@ -35,7 +35,7 @@ Read `my-ads-profile.md` and the latest `market-research-*.md`, its brief and "F
 
 **F. Score it against the bar.** Score the chosen offer on the five parts in `reference/offers.md` (`strong`, `weak` or `missing`), each with the one line that earns the score. It clears the bar only when "what they get", "why it's worth it", "why believe it" and "how easy" are all `strong`; "why now" may be `none` when nothing true exists, never made up. Below the bar: say which part is short and the one change that would fix it, go back to C or E, and score again. Never ask for sign-off on an offer below the bar.
 
-**G. Lock it.** Only once it clears the bar (or the user accepts a named gap in so many words). Save it to "My offer" in `my-ads-profile.md`: the offer line, believability lines, what happens next, the value (if provable). Update "Current step" and "Next step".
+**G. Lock it.** Only once it clears the bar (or the user accepts a named gap in so many words). Save it to "My offer" in `my-ads/my-ads-profile.md`: the offer line, believability lines, what happens next, the value (if provable). Update "Current step" and "Next step".
 
 ## Decision rules
 - No sign-off below the bar: the five-part score comes before the sign-off question, every time.
@@ -57,4 +57,4 @@ Statuses: `pass` (clears the bar, built on the research) · `hypothesis` (no res
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Reads the ad account freely; creates nothing.
 - The business decides what it can honour; Claude never fills in a guarantee or finance option they didn't confirm.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

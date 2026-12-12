@@ -8,10 +8,10 @@
       "name": "meta-ads-engine",
       "source": "./",
       "description": "Free Claude skills that run Meta ads for local businesses (built on home improvement): numbers, research, offer, ad plan, HOME scripts, ads made from proven formats, testing and scaling.",
-      "version": "0.14.0"
+      "version": "0.14.1"
     }
   ],
   "metadata": {
-    "description": "The Meta Ads Engine: free Claude skills for running Meta (Facebook and Instagram) ads end to end, for any business."
+    "description": "The Meta Ads Engine: free Claude skills for running Meta (Facebook and Instagram) ads end to end, for local businesses (built on home improvement)."
   }
 }

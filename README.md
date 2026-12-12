@@ -8,13 +8,14 @@ Never run an ad? It starts with what you can afford to pay for a customer and th
 
 **Claude Code** (terminal, desktop app or IDE):
 ```
-/plugin marketplace add chrisavandy-automation/claude-meta-ads-engine
+/plugin marketplace add HyperionLLAMA/claude-meta-ads-engine1
 /plugin install meta-ads-engine@meta-ads-engine
 ```
+*(Forked from [chrisavandy-automation/claude-meta-ads-engine](https://github.com/chrisavandy-automation/claude-meta-ads-engine).)*
 
 **Claude app (claude.ai):** download `dist/meta-ads-engine-all-skills.zip` from this repo, unzip it, and upload each skill's zip under Settings → Capabilities → Skills. Start with `get-started`, `numbers-first`, `offer-check`, `hooks-and-scripts` and `kill-or-keep` if you don't want all 23.
 
-## Connect two things (strongly recommended)
+## Connect your tools (strongly recommended)
 
 1. **Your Meta ad account.** In Claude: Settings → Connectors → add **Meta Ads**, and sign in with the Facebook profile that manages your ad account. Claude can then read your numbers and build campaigns for you as drafts.
 2. **Your customer data, whatever you have:** your sales call recorder, your CRM or shop, and wherever your reviews live. Your customers' own words write better ads than anyone, and your sales data shows which ads actually make money. No connector for something? Paste the best 10–20 when Claude asks.
@@ -89,17 +90,18 @@ Found a problem it can't fix? Open an issue on this repo.
 |---|---|
 | Everything lives in `my-ads/` | `brand/`, `photos/`, `research/`, `scripts/`, `templates/`, `creative/`, `campaigns/`, `reports/` |
 | `templates/` | One folder per ad format you copy: a format card (layout, slots, what it needs, the ad it came from), growing every round |
-| `my-ads-profile.md` | Your business, targets, offer, data sources, standing permissions and where you are |
-| `reports/ads-tracker.md` + dashboard | Target v actual, a daily log of changes, every ad you've run with its HOME hook, and a one-page dashboard |
-| `market-research-<month>.md` | The 6C research: your customers' words, what competitors run, forums and creators, 10 angles and the wedge |
-| `my-tool-notes.md` | Tool problems Claude has fixed on your account |
+| `my-ads/my-ads-profile.md` | Your business, targets, offer, data sources, standing permissions and where you are |
+| `my-ads/reports/ads-tracker.md` + dashboard | Target v actual, a daily log of changes, every ad you've run with its HOME hook, and a one-page dashboard |
+| `my-ads/research/market-research-<month>.md` | The 6C research: your customers' words, what competitors run, forums and creators, 10 angles and the wedge |
+| `my-ads/my-tool-notes.md` | Tool problems Claude has fixed on your account |
 | Plans, scripts, briefs, build sheets, readouts | One file per job, so nothing lives only in a chat |
 
 ## For contributors
 - `skills/<name>/SKILL.md`: the steps; `skills/<name>/reference/`: what the skill knows
 - `shared/`: the rules of thumb, the profile template, the folder layout and the tool-notes template. Edit here, then run `scripts/sync-shared.sh`
 - `scripts/package.sh`: rebuilds the claude.ai zips in `dist/`
+- `node scripts/check.mjs`: checks shared sync, zip freshness, reference links, table columns, stale step letters, version parity and trigger test coverage
 - `tests/run-triggers.sh <label>`: with the plugin installed, sends 24 everyday requests to Claude and records which skill starts for each (all should match)
 - `docs/plan.md`: the plan · `docs/skill-template.md`: the shape every skill follows · `docs/next-up.md`: handover · `docs/tool-notes.md`: tool problems found while building
 
-MIT licence. Version 0.14.0.
+MIT licence. Version 0.14.1.

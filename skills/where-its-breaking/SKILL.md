@@ -13,8 +13,8 @@ Step Q of the engine (Part 4, Analyse). Say "Step Q.<letter>: <name>" as each st
 Next skill: R `next-iterations` (ad-level fixes), G `ad-check` (rewrite), K `pixel-and-events` (numbers don't add up), or T `why-not-working` (every ad weak at once).
 
 ## Inputs
-Read `my-ads-profile.md` and `ads-tracker.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` and `my-ads/reports/ads-tracker.md` first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. Which ads (or campaign) should I look at?
   2. What's the result you want, and what happens after the click?
   3. Of the leads you got, roughly how many became customers?
@@ -33,7 +33,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 
 **F. One change per ad.** The single change most likely to fix the break, and a superpair if the account has a strong hook and a strong body in different ads.
 
-**G. Save** the diagnosis to `ads-tracker.md` (notes column) and update "Current step" and "Next step" in the profile.
+**G. Save** the diagnosis to `my-ads/reports/ads-tracker.md` (notes column) and update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Compare with the account's own ads first, the starting points second.
@@ -54,4 +54,4 @@ Statuses: `pass` · `hypothesis` (too little data) · `needs_data`.
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Reads the ad account freely; changes nothing.
 - Says what it can't see (sales, the follow-up) rather than guessing.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

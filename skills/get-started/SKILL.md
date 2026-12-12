@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Sets up the Meta ads engine: a few questions about the business, connecting Meta and customer data, a saved profile, and where to start. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "my ads aren't working", "where do I start", "can you look at my ad account"), when they say "get started with my ads", or "update my ads profile".
+description: Sets up the Meta ads engine: a few questions about the business, connecting Meta and customer data, a saved profile, and where to start. Use the first time someone asks for help with Meta, Facebook or Instagram ads ("help me run my Meta ads", "help me with Facebook ads", "I've never run ads", "where do I start", "can you look at my ad account"), when they say "get started with my ads", or "update my ads profile".
 ---
 
 # Get started
@@ -12,14 +12,14 @@ Step A of the engine. Say "Step A.<letter>: <name>" as each step below runs, so 
 - They run it directly (`/meta-ads-engine:get-started` in Claude Code) or say "get started with my ads".
 - They say "update my ads profile" (go to step C for the parts that changed, then D).
 
-Other skills don't send users here when the profile is missing: each one asks the few questions it needs itself (see `docs/skill-template.md`, Inputs). This skill is the full version.
+Other skills don't send users here when the profile is missing: each one asks the few questions it needs itself (each skill's Inputs section lists its 3–4 quick questions). This skill is the full version.
 
 ## Inputs
-- Nothing required. If `my-ads-profile.md` already exists, read it and only ask about what's missing or changed.
+- Nothing required. If `my-ads/my-ads-profile.md` already exists, read it and only ask about what's missing or changed.
 - The Meta Ads connector, if connected (step C asks them to connect it).
 
 ## Steps
-**A. Situation.** One line on what's about to happen ("Six quick questions so every step fits your business. I only ever read your ad account, never change it."), then one question with these options:
+**A. Situation.** One line on what's about to happen ("Eight quick questions so every step fits your business. Nothing changes in your ad account unless you tell me to."), then one question with these options:
 1. I've never run ads
 2. I run ads, but the results are poor
 3. My ads work and I want more from them
@@ -35,7 +35,7 @@ Other skills don't send users here when the profile is missing: each one asks th
 5. What have you tried with ads so far, and what happened? (Skip for situation 1.)
 6. What could you comfortably spend a month? Who'll make the ads, and who could be on camera (you, staff, a creator, an AI presenter, nobody)?
 7. When a new enquiry comes in, how fast does someone reply: minutes, hours, or the next day?
-8. Do you know your ad account ID and whether a pixel is installed? ("Not sure" is fine; step C of the engine checks.)
+8. Do you know your ad account ID and whether a pixel is installed? ("Not sure" is fine; step A.C below and J `account-setup` / K `pixel-and-events` check.)
 
 If they don't know their conversion rates, say the engine will use starting points (`reference/rules-of-thumb.md`, section 1) until real numbers come in. Don't let a "not sure" stop the interview.
 
@@ -66,7 +66,7 @@ Whatever Claude has no connector for, a paste or export of the best 10–20 is p
 - Connector says the account has never spent and they picked situation 2 or 3 → check with them (wrong account, or they ran ads somewhere else); don't route on a guess.
 
 ## Output
-1. The saved (or shown) `my-ads-profile.md`.
+1. The saved (or shown) `my-ads/my-ads-profile.md`.
 2. Three lines: "You're starting at <letter> <skill> because <reason>. After that: <next>, then <next>."
 3. One question: "Shall I start <skill> now?" (or the answer to the question they came in with).
 
@@ -78,4 +78,4 @@ Statuses: `pass` (profile written) · `needs_data` (something needed to route is
 - Don't judge their ads or account here; that's Part 4. Just find the starting point.
 - Never invent a number for them. "Not sure" stays "not sure" until a skill works it out.
 - Plain words. If a Meta term has to come up (pixel, ad set), explain it in one line the first time.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

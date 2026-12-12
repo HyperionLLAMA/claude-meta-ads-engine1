@@ -41,5 +41,5 @@ Not sure of costs? Use the price and say the target will be on the generous side
 Daily test budget = ads in the test × daily budget per ad set (rules of thumb, section 2).
 Monthly = daily × 30. Compare with what they said they can spend:
 - It fits: good.
-- It doesn't: fewer ads in the test (3 is the floor), or the test will take longer to read. Say which, plainly. Never quietly shrink the per-ad budget below the floor, because a starved ad can't be judged.
+- It doesn't: fewer ads in the test (2 is the floor for a fair test; under 2, use the small-budget start in rules of thumb, section 2), or the test will take longer to read. Say which, plainly. Never quietly shrink the per-ad budget below the floor, because a starved ad can't be judged.
 - Cost per lead targets above the monthly budget (e.g. 300 per lead on 500 a month): say it straight. One or two results a month can't be tested properly; suggest a cheaper first step (an enquiry instead of a sale, a lower-priced offer) and leave the choice to them.

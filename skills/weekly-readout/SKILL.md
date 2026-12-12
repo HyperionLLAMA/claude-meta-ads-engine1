@@ -13,7 +13,7 @@ Step W of the engine (Readout). Say "Step W.<letter>: <name>" as each step runs.
 Next skill: whatever the first item in "What to do next" names.
 
 ## Inputs
-Read `my-ads-profile.md` and `ads-tracker.md` first.
+Read `my-ads/my-ads-profile.md` and `my-ads/reports/ads-tracker.md` first.
 - **No profile or no target?** This needs both: run `get-started` and B `numbers-first` first (by hand), or on a schedule, write a two-line page saying what's missing and stop.
 - The account through the Meta Ads connector; calls and sales from connected tools (or ask, when run by hand).
 
@@ -26,7 +26,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` first.
 
 **D. Write the page** ("The page"), or the two-line "nothing to report" version.
 
-**E. Save** `reports/readouts/<yyyy-mm-dd>.md` and update the profile's "Current step" and "Next step".
+**E. Save** `my-ads/reports/readouts/<yyyy-mm-dd>.md` and update the profile's "Current step" and "Next step".
 
 ## Decision rules
 - One page; detail stays in the tracking sheet.
@@ -44,4 +44,4 @@ Statuses: `pass` · `needs_data` (no target or no account access).
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Acts only within the standing permissions in the profile; everything else is a recommendation.
 - Never creates, publishes, deletes or changes anything except under those permissions.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

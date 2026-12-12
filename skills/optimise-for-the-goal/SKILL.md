@@ -14,8 +14,8 @@ Step V of the engine (Part 5, Scale). Say "Step V.<letter>: <name>" as each step
 Next skill: M `launch-build` (the new ad set, as a draft), then P `kill-or-keep` to pick the winner after 7 days.
 
 ## Inputs
-Read `my-ads-profile.md` and `ads-tracker.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` and `my-ads/reports/ads-tracker.md` first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What does the campaign optimise for now, and what's the result that pays?
   2. How many of those (calls, sales) did you get in the last month?
   3. Do your sales or bookings get sent back to Meta, or only recorded in your CRM?
@@ -52,4 +52,4 @@ Statuses: `pass` · `fix` (tracking of the deeper event not reliable) · `needs_
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Plans only; M `launch-build` builds, as a draft, after the user's yes.
 - Reads the account and connected tools; changes nothing here.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

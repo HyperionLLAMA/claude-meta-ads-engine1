@@ -13,8 +13,8 @@ Step U of the engine (Part 5, Scale). Say "Step U.<letter>: <name>" as each step
 Next skill: M `launch-build` (builds it as a draft), then N `ready-to-launch`.
 
 ## Inputs
-Read `my-ads-profile.md` and the latest `market-research-*.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` and the latest `my-ads/research/market-research-*.md` first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What's the result you want, and what happens after the click?
   2. Why do people usually not buy first time (price, trust, timing, questions)?
   3. Roughly how many people visit the site a month?
@@ -29,7 +29,7 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` first.
 
 **D. Ads.** One per reason people didn't act ("The ads"), using objections, reviews and proof from the research file. 3–6 ads. Hand the words to F `hooks-and-scripts` or write short ones here, then H `creative-brief` and I `produce-ads` if they need making.
 
-**E. Plan and hand over.** Save `campaigns/retargeting-plan.md` (audiences, campaign, budget, ads). M `launch-build` builds the audiences and campaign as a draft, after the user's yes.
+**E. Plan and hand over.** Save `my-ads/campaigns/retargeting-plan.md` (audiences, campaign, budget, ads). M `launch-build` builds the audiences and campaign as a draft, after the user's yes.
 
 **F.** Update "Current step" and "Next step" in the profile.
 
@@ -44,10 +44,10 @@ Read `my-ads-profile.md` and the latest `market-research-*.md` first.
 2. The plan.
 3. Next: "M `launch-build` builds it as a draft. Shall I start?"
 
-Statuses: `pass` · `fix` (audiences too small) · `needs_data` (no pixel events yet).
+Statuses: `pass` · `fix` (audiences too small) · `needs_data` (no pixel events, video views, page engagement or instant-form opens yet).
 
 ## Guardrails
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Plans only; M `launch-build` creates audiences and the campaign, as drafts, after the user's yes.
 - No retargeting copy that implies you know personal details about the viewer ("Still thinking about your debt?"); Meta rejects it.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

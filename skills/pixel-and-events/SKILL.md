@@ -15,8 +15,8 @@ Step K of the engine (Part 3, Campaign set-up). Say "Step K.<letter>: <name>" as
 Next skill: L `campaign-structure`.
 
 ## Inputs
-Read `my-ads-profile.md` first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What happens after someone clicks your ad, step by step (page, form, booking, checkout)?
   2. What's the website or funnel built with?
   3. What's the result you want from ads?
@@ -35,7 +35,7 @@ Read `my-ads-profile.md` first.
 
 **F. Test.** Walk them through "Test before a penny is spent" in `reference/install-and-test.md`, step by step, and get them to confirm each event appears once, on the right page. Anything odd: "The fix list" table.
 
-**G. Save.** In `my-ads-profile.md`: dataset ID, the event map, the event to optimise for, server-side events on/off, test date. Update "Current step" and "Next step".
+**G. Save.** In `my-ads/my-ads-profile.md`: dataset ID, the event map, the event to optimise for, server-side events on/off, test date. Update "Current step" and "Next step".
 
 ## Decision rules
 - An event only counts as working when they've seen it fire on the right page from their own test, not because the code is installed.
@@ -55,4 +55,4 @@ Statuses: `pass` · `fix` · `needs_data` · `hypothesis` (looks right in code, 
 - Never changes their dataset, events, site or settings; they do it. Reads the ad account freely. Only M `launch-build` creates (unpublished drafts, after the user's yes); only N `ready-to-launch` publishes (when the user asks); only P `kill-or-keep` switches ads off and only S `scale-check` raises the scaling budget (each when the user asks, or under a standing permission they set in their profile). Never deletes.
 - Test orders: suggest a cheap product or a refunded order; never a fake lead into a real client's CRM without telling them.
 - Privacy: advanced matching sends hashed customer details; tell them to make sure their privacy policy and cookie banner cover Meta tracking where the law requires it (UK and EU especially).
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

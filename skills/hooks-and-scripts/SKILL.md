@@ -13,10 +13,10 @@ Step F of the engine (Part 2, Creative). Say "Step F.<letter>: <name>" as each s
 Next skill: G `ad-check`.
 
 ## Inputs
-Read `my-ads-profile.md` (especially "My offer" and "How much I check") and the latest `idea-sheet-round-*.md` first (it holds each ad's hook type, recipe, offer, and the format card each ad copies).
+Read `my-ads/my-ads-profile.md` (especially "My offer" and "How much I check") and the latest `my-ads/scripts/idea-sheet-round-*.md` first (it holds each ad's hook type, recipe, offer, and the format card each ad copies).
 - **No offer locked?** Run D `offer-check` first; HOME needs one fixed offer.
 - **No idea sheet?** Ask for the angle and format of each ad, or run E `idea-sheet` quickly.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, where, and what's the first step you offer?
   2. What proof do you have (reviews, numbers, finished jobs, years, guarantee)?
   3. How do you talk: formal, friendly, blunt? Any words you'd never use?
@@ -36,7 +36,7 @@ Read `my-ads-profile.md` (especially "My offer" and "How much I check") and the 
 
 **G. Self-check** against the hook rules and the writing rules (no personal-attribute questions, numbers from the user). Point to one or two matching real ads in `reference/examples.md` for inspiration. At gate level 1, show each script and stop for the user's yes; at 2 and above, carry on to G `ad-check` (`reference/creative-gates.md`).
 
-**H. Save** `scripts/scripts-round-<n>.md` in the format in `reference/script-file.md`, each ad tagged with its code, hook code and recipe. Update "Current step" and "Next step" in the profile.
+**H. Save** `my-ads/scripts/scripts-round-<n>.md` in the format in `reference/script-file.md`, each ad tagged with its code, hook code and recipe (if the idea sheet didn't assign ad codes yet, set the campaign tag and codes now from `reference/folders.md`). Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - The offer stays fixed across the round; the hooks are what's tested.

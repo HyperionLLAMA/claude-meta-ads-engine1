@@ -1,6 +1,6 @@
 # Tool notes
 
-Claude keeps this file by itself. You never need to touch it.
+Claude keeps this file at `my-ads/my-tool-notes.md` by itself. You never need to touch it.
 
 Every time a tool call fails (the Meta Ads connector, an upload, a file), Claude writes down what went wrong and what worked instead. Every skill reads this before it calls a tool, so the same problem doesn't happen twice on your account.
 

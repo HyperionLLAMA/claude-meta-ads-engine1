@@ -2,7 +2,7 @@
 
 One file, three parts. Ads Manager tells you what Meta saw; the sheet adds what happened after (calls, sales, money in) and what you changed, so you can see whether the ads pay.
 
-Save it as `reports/ads-tracker.md` (or a spreadsheet with the same three tabs: the CSV blocks below paste straight in).
+Save it as `my-ads/reports/ads-tracker.md` (or a spreadsheet with the same three tabs: the CSV blocks below paste straight in).
 
 ## Part 1: Target v actual (one block per month)
 Fill the target before the month; fill the actual at month end (or weekly, as a running total). Next month's target starts from this month's actual.
@@ -19,7 +19,7 @@ Fill the target before the month; fill the actual at month end (or weekly, as a 
 | Money in from those sales | | | sales × what a sale is worth to you |
 | Return on ad spend | | | money in ÷ spend |
 
-Targets come from `my-ads-profile.md` → "My numbers" (B `numbers-first`).
+Targets come from `my-ads/my-ads-profile.md` → "My numbers" (B `numbers-first`).
 
 ## Part 2: Daily log
 | Date | Spend | Results | Cost per result | Calls / sales (from your records) | What changed today |
@@ -29,7 +29,7 @@ Targets come from `my-ads-profile.md` → "My numbers" (B `numbers-first`).
 
 ## Part 3: Ad tracker (every ad ever run)
 | Ad code | Hook code | Recipe | Angle | Format | Hook (first line) | Started | Spend | Results | Cost per result | Status | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|---|---|
 
 Status: `testing` · `winner` (at or under target) · `off` (switched off, with the reason) · `tired` (was a winner, now slipping).
 

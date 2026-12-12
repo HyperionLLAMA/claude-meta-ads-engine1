@@ -14,8 +14,8 @@ Step O of the engine (Part 4, Analyse). Say "Step O.<letter>: <name>" as each st
 Next skill: P `kill-or-keep`.
 
 ## Inputs
-Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` and `my-ads/reports/ads-tracker.md` (if it exists) first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What's the result you want from ads, and what's your target cost for it?
   2. Which campaign(s) should the sheet follow?
   3. Where do you keep track of calls and sales (calendar, CRM, spreadsheet, memory)?
@@ -24,9 +24,9 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
 - The user's own calls and sales for the period (Meta can't see most of these).
 
 ## Steps
-**A. Set up (first time only).** Create `reports/ads-tracker.md` from `reference/sheet-layout.md`: this month's targets from "My numbers", every live ad in the ad tracker with its code, HOME hook code, recipe, angle, format and hook line (from the test plan and scripts).
+**A. Set up (first time only).** Create `my-ads/reports/ads-tracker.md` from `reference/sheet-layout.md`: this month's targets from "My numbers", every live ad in the ad tracker with its code, HOME hook code, recipe, angle, format and hook line (from the test plan and scripts).
 
-**A2. Dashboard and columns (first time only).** Build `reports/ads-dashboard.html`, a one-page view of the tracker: spend v target, cost per lead by ad and by hook code, and hook rate, hold rate, click-through and click-to-lead rate worked out from the account's numbers. (In a chat with no files, show it as a page Claude makes.) Optional: if they want the same numbers inside Ads Manager, give the click path for a saved column preset with custom metrics: hook rate = 3-second plays ÷ impressions, hold rate = ThruPlays ÷ impressions, conversion rate = leads ÷ link clicks. The connector can't create columns, so this one is theirs to click.
+**A2. Dashboard and columns (first time only).** Build `my-ads/reports/ads-dashboard.html`, a one-page view of the tracker: spend v target, cost per lead by ad and by hook code, and hook rate, hold rate, click-through and click-to-lead rate worked out from the account's numbers. (In a chat with no files, show it as a page Claude makes.) Optional: if they want the same numbers inside Ads Manager, give the click path for a saved column preset with custom metrics: hook rate = 3-second plays ÷ impressions, hold rate = ThruPlays ÷ impressions, conversion rate = leads ÷ link clicks. The connector can't create columns, so this one is theirs to click.
 
 **B. Pull Meta's numbers** since the last update: spend, results and cost per result, per ad and in total. With the connector, read ad-level results for the date range; without it, ask for an export or screenshot of the ads with those columns.
 
@@ -40,7 +40,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if it exists) first.
 
 **F2. Refresh the dashboard** from the updated sheet.
 
-**G. Save.** Update `ads-tracker.md`. Update "Current step" and "Next step" in the profile.
+**G. Save.** Update `my-ads/reports/ads-tracker.md`. Update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - The sheet's sales and money in come from the user's records, not Meta's estimates; say when they're missing.
@@ -59,4 +59,4 @@ Statuses: `pass` · `needs_data` (no targets, or no numbers for the period).
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Reads the ad account freely; changes nothing in it.
 - Sales and calls come from their connected records or their own answer; Claude never fills them in from guesses.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."

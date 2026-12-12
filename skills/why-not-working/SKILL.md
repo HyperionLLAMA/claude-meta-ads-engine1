@@ -14,8 +14,8 @@ Step T of the engine (Part 5, Scale). Say "Step T.<letter>: <name>" as each step
 Next skill: whichever skill the first broken check points to.
 
 ## Inputs
-Read `my-ads-profile.md` and `ads-tracker.md` (if they exist) first.
-- **No profile?** Ask these, save them to a new `my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
+Read `my-ads/my-ads-profile.md` and `my-ads/reports/ads-tracker.md` (if they exist) first.
+- **No profile?** Ask these, save them to a new `my-ads/my-ads-profile.md` from `reference/profile-template.md`, mention once that saying "get started with my ads" fills in the rest, and carry on:
   1. What do you sell, and what does a sale bring in after costs?
   2. What result do you want, and what has it been costing?
   3. How many real leads and sales did you get in the same period (from your own records)?
@@ -30,7 +30,7 @@ Read `my-ads-profile.md` and `ads-tracker.md` (if they exist) first.
 
 **D. The verdict.** The first broken thing, the evidence, and the one fix, with the skill that does it. If more than one is broken, the order of fixing.
 
-**E. Save** the diagnosis to `ads-tracker.md` notes and update "Current step" and "Next step" in the profile.
+**E. Save** the diagnosis to `my-ads/reports/ads-tracker.md` notes and update "Current step" and "Next step" in the profile.
 
 ## Decision rules
 - Fix in order; never skip to "new ads" while tracking is broken.
@@ -49,4 +49,4 @@ Statuses: `pass` (nothing broken: give it more time or more ads) · `fix` · `ne
 - Files go in `my-ads/` in the folders listed in `reference/folders.md`.
 - Reads the ad account and connected tools; changes nothing here (the fixing skills do that under their own rules).
 - No blaming Meta or the market before checks 1–6 are done.
-- Tool notes (silent): before any tool call, read `my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
+- Tool notes (silent): before any tool call, read `my-ads/my-tool-notes.md` and apply any `always` fix; when a call fails, fix it if possible and write the row yourself without asking (`reference/tool-notes-template.md`). One line in the output: "<n> tool problems fixed and noted."
