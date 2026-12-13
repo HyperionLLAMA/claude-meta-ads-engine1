@@ -88,8 +88,9 @@ function serializeFormValue(val) {
 /**
  * Perform a Meta Graph API request with Bearer token authentication.
  */
-export async function graphRequest(method, endpoint, params = {}) {
-  const { token, apiVersion } = getMetaConfig();
+export async function graphRequest(method, endpoint, params = {}, overrideToken = null) {
+  const { token: configToken, apiVersion } = getMetaConfig();
+  const token = overrideToken || configToken;
   const cleanEndpoint = String(endpoint).replace(/^\/+/, "");
   const url = new URL(`https://graph.facebook.com/${apiVersion}/${cleanEndpoint}`);
 
@@ -137,6 +138,30 @@ export async function graphRequest(method, endpoint, params = {}) {
   }
 
   return json;
+}
+
+/**
+ * Exchange the System User token for a Page Access Token for page-scoped endpoints.
+ */
+async function getPageAccessToken(pageId) {
+  const cleanId = String(pageId).trim();
+  try {
+    const pageRes = await graphRequest("GET", `/${cleanId}`, { fields: "access_token" });
+    if (pageRes?.access_token) return pageRes.access_token;
+  } catch {
+    // Fall back to /me/accounts below.
+  }
+
+  const accountsRes = await graphRequest("GET", "/me/accounts", {
+    fields: "id,access_token",
+    limit: 100,
+  });
+  const match = (accountsRes?.data || []).find((p) => String(p.id) === cleanId);
+  if (match?.access_token) return match.access_token;
+
+  throw new Error(
+    `Could not retrieve a Page Access Token for page ${cleanId}. In Meta Business Settings -> Users -> System users -> Assign assets, assign this Page to your System User with pages_read_engagement and leads_retrieval permissions.`
+  );
 }
 
 async function safeSubCall(fn) {
@@ -476,11 +501,18 @@ export const TOOLS = [
       additionalProperties: false,
     },
     async handler(args) {
-      return graphRequest("GET", `/${String(args.page_id).trim()}/leadgen_forms`, {
-        fields:
-          "id,name,status,leads_count,questions,privacy_policy_url,follow_up_action_url,thank_you_page",
-        limit: args.limit ?? 50,
-      });
+      const pageId = String(args.page_id).trim();
+      const pageToken = await getPageAccessToken(pageId);
+      return graphRequest(
+        "GET",
+        `/${pageId}/leadgen_forms`,
+        {
+          fields:
+            "id,name,status,leads_count,questions,privacy_policy_url,follow_up_action_url,thank_you_page,context_card",
+          limit: args.limit ?? 50,
+        },
+        pageToken
+      );
     },
   },
   {
