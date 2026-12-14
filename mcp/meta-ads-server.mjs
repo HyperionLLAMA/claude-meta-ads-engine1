@@ -550,7 +550,11 @@ export const TOOLS = [
         status: "PAUSED", // Enforced guardrail: drafts only
         special_ad_categories: args.special_ad_categories ?? [],
       };
-      if (args.daily_budget !== undefined) payload.daily_budget = args.daily_budget;
+      if (args.daily_budget !== undefined) {
+        payload.daily_budget = args.daily_budget;
+      } else {
+        payload.is_adset_budget_sharing_enabled = false;
+      }
       if (args.bid_strategy) payload.bid_strategy = args.bid_strategy;
 
       const created = await graphRequest("POST", `/${actId}/campaigns`, payload);
